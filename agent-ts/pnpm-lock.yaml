@@ -10,10 +10,10 @@ importers:
     dependencies:
       '@livekit/agents':
         specifier: ^1.10.1
-        version: 1.10.1(@livekit/rtc-node@1.2.3)(@types/node@26.6.6)(typescript@6.0.3)(zod@4.6.7)
+        version: 1.11.0(@livekit/rtc-node@1.2.3)(@types/node@26.6.6)(typescript@6.0.3)(zod@4.6.7)
       '@livekit/plugins-ai-coustics':
         specifier: ^0.3.6
-        version: 0.3.6(@livekit/agents@1.10.1(@livekit/rtc-node@1.2.3)(@types/node@26.6.6)(typescript@6.0.3)(zod@4.6.7))(@livekit/rtc-node@1.2.3)
+        version: 0.3.6(@livekit/agents@1.11.0(@livekit/rtc-node@1.2.3)(@types/node@26.6.6)(typescript@6.0.3)(zod@4.6.7))(@livekit/rtc-node@1.2.3)
       '@livekit/rtc-node':
         specifier: ^1.2.3
         version: 1.2.3
@@ -529,8 +529,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@livekit/agents@1.10.1':
-    resolution: {integrity: sha512-POqIdkXYc4eUR913unmimddGONQ87xfhbQ2eurOmy6uGioFLqABm1RRkZeaw57GsHqRzxfVcqbsP6IDqXwhfiQ==}
+  '@livekit/agents@1.11.0':
+    resolution: {integrity: sha512-srv/7SEYPeLwjOqnFQyI+rpLug8XI7Wru5I4DTdRia77zg+4HEIjFoSZ8Ay1BZqTmX5VHBUx5u/hc1zV1h1LyQ==}
     hasBin: true
     peerDependencies:
       '@livekit/rtc-node': ^1.2.2
@@ -2490,7 +2490,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@livekit/agents@1.10.1(@livekit/rtc-node@1.2.3)(@types/node@26.6.6)(typescript@6.0.3)(zod@4.6.7)':
+  '@livekit/agents@1.11.0(@livekit/rtc-node@1.2.3)(@types/node@26.6.6)(typescript@6.0.3)(zod@4.6.7)':
     dependencies:
       '@bufbuild/protobuf': 1.10.1
       '@livekit/av': 10.1.0
@@ -2640,9 +2640,9 @@ snapshots:
   '@livekit/plugins-ai-coustics-x86_64-unknown-linux-gnu@0.3.6':
     optional: true
 
-  '@livekit/plugins-ai-coustics@0.3.6(@livekit/agents@1.10.1(@livekit/rtc-node@1.2.3)(@types/node@26.6.6)(typescript@6.0.3)(zod@4.6.7))(@livekit/rtc-node@1.2.3)':
+  '@livekit/plugins-ai-coustics@0.3.6(@livekit/agents@1.11.0(@livekit/rtc-node@1.2.3)(@types/node@26.6.6)(typescript@6.0.3)(zod@4.6.7))(@livekit/rtc-node@1.2.3)':
     dependencies:
-      '@livekit/agents': 1.10.1(@livekit/rtc-node@1.2.3)(@types/node@26.6.6)(typescript@6.0.3)(zod@4.6.7)
+      '@livekit/agents': 1.11.0(@livekit/rtc-node@1.2.3)(@types/node@26.6.6)(typescript@6.0.3)(zod@4.6.7)
       '@livekit/rtc-node': 1.2.3
       '@ubjs/core': 0.31.0-5
       '@ubjs/node': 0.31.0-5
