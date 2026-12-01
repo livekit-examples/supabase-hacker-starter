@@ -9,7 +9,7 @@ description = "Voice AI agent that integrates Supabase with LiveKit Agents (5 pa
 requires-python = ">=3.11, <3.16"
 
 dependencies = [
-    "livekit-agents~=1.8",
+    "livekit-agents~=1.9",
     "livekit-plugins-ai-coustics~=0.3",
     "python-dotenv",
     "supabase>=2.7",
