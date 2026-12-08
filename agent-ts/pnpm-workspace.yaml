@@ -6,3 +6,10 @@ allowBuilds:
   '@livekit/local-inference': false
   esbuild: false
   sharp: false
+
+# Security: @livekit/throws-transformer@0.1.8 (latest, via @livekit/agents) still
+# requires glob ^13, which is affected by GHSA-qxr8-q827-836c / GHSA-c6wh-w8c3-cv3g
+# and pulls in a vulnerable minimatch 10. It only calls glob.sync() in its CLI,
+# which glob 15 still provides. Drop this once throws-transformer allows glob >=14.0.6.
+overrides:
+  '@livekit/throws-transformer>glob': ^15.0.2
