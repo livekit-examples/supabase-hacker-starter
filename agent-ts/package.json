@@ -22,8 +22,8 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@trivago/prettier-plugin-sort-imports": "^6.1.0",
-    "@types/node": "^26.6.11",
+    "@trivago/prettier-plugin-sort-imports": "^6.1.2",
+    "@types/node": "^26.6.12",
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
     "jiti": "^2.7.0",
