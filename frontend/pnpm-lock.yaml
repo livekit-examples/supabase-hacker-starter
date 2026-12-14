@@ -3284,8 +3284,8 @@ packages:
     engines: {node: '>=16'}
     hasBin: true
 
-  minimatch@11.0.12:
-    resolution: {integrity: sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==}
+  minimatch@11.0.13:
+    resolution: {integrity: sha512-TWcAlkmh2ownNpGJH476QHAIPg4OOf/tp1RsGS6xsvdc9xmrhRvImOZamqTrcW6z22e/DAuMnGwGPS0loIE88w==}
     engines: {node: 20 || >=22}
 
   minimatch@3.1.5:
@@ -3632,8 +3632,8 @@ packages:
     resolution: {integrity: sha512-dYqgNSZbDwkaJ2ceRd9ojCGjBq+mOm9LmtXnAnEGyHhN/5R7iDW2TRw3h+o/jCFxus3P2LfWIIiwowAjANm7IA==}
     engines: {node: '>= 0.4'}
 
-  rehype-harden@1.1.9:
-    resolution: {integrity: sha512-MdIR9vx9nPo7dTRC2DLb8Ywdx2oDcIuLAFKGA5CmTidkuxli55iRjfMvXL/Lqw7cRG4qMQj441AXxJ5Yw9nC9w==}
+  rehype-harden@1.1.12:
+    resolution: {integrity: sha512-iZBU1VdcR6Ba3h4IaiBIN47umBs5ipVMnKVsZmDM9ar4ACIjmzYwiBDcCudlBGVLXo7qc4PKtlsjrHhpimD1ng==}
 
   rehype-raw@7.0.0:
     resolution: {integrity: sha512-/aE8hCfKlQeA8LmyeyQvQF3eBiLRGNlfBJEvWH7ivp9sBqs7TNqBL5X3v157rM4IFETqDnIOO+z5M/biZbo9Ww==}
@@ -4224,7 +4224,7 @@ snapshots:
     dependencies:
       '@eslint/object-schema': 3.0.5
       debug: 4.4.3
-      minimatch: 11.0.12
+      minimatch: 11.0.13
     transitivePeerDependencies:
       - supports-color
 
@@ -5470,7 +5470,7 @@ snapshots:
       '@babel/parser': 7.29.19
       '@babel/types': 7.29.18
       javascript-natural-sort: 0.7.1
-      minimatch: 11.0.12
+      minimatch: 11.0.13
       parse-imports-exports: 0.2.4
       prettier: 3.10.2
 
@@ -5609,7 +5609,7 @@ snapshots:
       '@typescript-eslint/types': 8.75.0
       '@typescript-eslint/visitor-keys': 8.75.0
       debug: 4.4.3
-      minimatch: 11.0.12
+      minimatch: 11.0.13
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -6372,7 +6372,7 @@ snapshots:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       json-stable-stringify-without-jsonify: 1.0.1
-      minimatch: 11.0.12
+      minimatch: 11.0.13
       natural-compare: 1.4.0
       optionator: 0.9.4
     optionalDependencies:
@@ -7338,7 +7338,7 @@ snapshots:
 
   mime@4.1.2: {}
 
-  minimatch@11.0.12:
+  minimatch@11.0.13:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.1.4
@@ -7696,7 +7696,7 @@ snapshots:
       gopd: 1.2.0
       set-function-name: 2.0.2
 
-  rehype-harden@1.1.9:
+  rehype-harden@1.1.12:
     dependencies:
       unist-util-visit: 5.2.0
 
@@ -7925,7 +7925,7 @@ snapshots:
       marked: 18.4.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      rehype-harden: 1.1.9
+      rehype-harden: 1.1.12
       rehype-raw: 7.0.0
       rehype-sanitize: 6.0.0
       remark-gfm: 4.0.1
