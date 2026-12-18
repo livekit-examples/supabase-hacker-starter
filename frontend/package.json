@@ -76,5 +76,5 @@
     "tw-animate-css": "^1.5.0",
     "typescript": "^6.0.3"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.1"
 }
